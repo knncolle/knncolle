@@ -78,6 +78,10 @@ public:
      * Thus, the files created by this method are generally unsuitable for archival storage.
      * However, implementations are recommended to at least provide enough information to throw an exception if an incompatible version of `load_prebuilt_raw()` is used.
      *
+     * An implementation of this method may assume that `load_prebuilt_raw()` will be called on `dir` with the same template parameters as `Prebuilt`.
+     * Thus, it is not necessary to save information about these parameters.
+     * However, any additional template parameters for a `Prebuilt` subclass may need to be saved to faithfully reconstitute that subclass instance.
+     *
      * If a subclass does not implement this method, an error is thrown by default.
      *
      * @param dir Path to a directory in which to save the index.
