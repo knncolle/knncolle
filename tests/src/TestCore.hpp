@@ -5,6 +5,7 @@
 #include <vector>
 #include <random>
 #include <tuple>
+#include <algorithm>
 
 class TestCore {
 protected:
